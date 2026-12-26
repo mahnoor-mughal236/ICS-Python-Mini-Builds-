@@ -1,0 +1,9 @@
+a=10
+b= 8
+print("The addition of two variables",a,"and",b ,"=",(a+b) )
+print("The subtraction of two variables",a,"and",b ,"=",(a-b) )
+print("The multiplication of two variables",a,"and",b ,"=",(a*b) )
+print("The division of two variables",a,"and",b ,"=",(a/b) )
+print("The floor division of two variables",a,"and",b ,"=",(a//b) )
+print("The modulous of two variables",a,"and",b ,"=",(a%b) )
+print("The exponent of two variables",a,"and",b ,"=",(a**b) )
